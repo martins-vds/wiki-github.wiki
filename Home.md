@@ -1,3 +1,3 @@
-Welcome to the wiki-github wiki!
+# Welcome to the wiki-github wiki
 
-![e6cAZl](./.attachments/e6cAZl.png)
+![e6cAZl](/assets/e6cAZl.jpg)
