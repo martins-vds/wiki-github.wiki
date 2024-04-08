@@ -4,5 +4,5 @@
     - 1.0.0 Application-A
       - 1.0.0.0 Deployment
     - 1.0.1 Application-B
-      - 1.0.1.0 Deployment-2
+      - [Test](https://github.com/martins-vds/wiki-github/wiki/1.0.0-Application-A)
 
