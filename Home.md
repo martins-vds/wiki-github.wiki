@@ -1,5 +1,6 @@
 # Table of Contents
-	 - Wiki-Migration
+
+- Wiki-Migration
   - Application-A
    - Deployment
   - Application-B
